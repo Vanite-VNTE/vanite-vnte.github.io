@@ -63,6 +63,11 @@ async function showPublicRelease() {
   for (const kit of kits) {
     const label = kit.repository === "vanite-node" ? "Node downloads" : "Miner, wallet and explorer downloads";
     addReleaseLink(label, github + "/" + kit.repository + "/releases/tag/" + tag);
+    if (kit.repository === "vanite-tools") {
+      const guide = document.getElementById("friend-guide");
+      guide.href = github + "/vanite-tools/blob/" + tag + "/README.md#search-for-a-friend";
+      guide.hidden = false;
+    }
   }
   if (kits.length !== 2) return;
 
