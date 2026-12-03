@@ -52,7 +52,13 @@ h1 em { font-weight: 400; color: #c4ebf8; }
 .text-action { text-decoration: underline; }
 .hero-art { position: relative; z-index: 0; display: block; width: 123%; max-width: none; height: auto; margin-left: -9%; mask-image: linear-gradient(to right, transparent, black 12%, black 92%, transparent); }
 .section { padding-block: clamp(3.25rem, 7vw, 6.4rem); }
-.bounty-layout, .testnet-layout { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: clamp(2.5rem, 8vw, 8rem); }
+.direct-layout, .bounty-layout, .testnet-layout { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: clamp(2.5rem, 8vw, 8rem); }
+.direct-layout { align-items: start; }
+.direct-layout p:not(.eyebrow) { color: var(--muted); margin: .75rem 0 0; }
+.direct-options { border-top: 2px solid #7499aa; }
+.direct-options > div { padding-block: 1rem; }
+.direct-options > div + div { border-top: 1px solid var(--line); }
+.bounties { border-top: 1px solid var(--line); }
 h2 { max-width: 15ch; font-size: clamp(2.8rem, 4.3vw, 4.5rem); line-height: 1.04; }
 .section p:not(.eyebrow, .control-label) { max-width: 57ch; }
 .bounty-story > p:not(.eyebrow), .testnet-layout > div > p:not(.eyebrow) { color: var(--muted); margin: 1.05rem 0 0; }
@@ -84,15 +90,15 @@ code { font: .95em var(--mono); }
 @media (max-width: 50rem) {
   .hero-layout { grid-template-columns: 1.15fr 1fr; }
   .hero-art { width: 145%; margin-left: -15%; }
-  .bounty-layout, .testnet-layout { gap: 2.4rem; }
+  .direct-layout, .bounty-layout, .testnet-layout { gap: 2.4rem; }
 }
 @media (max-width: 42rem) {
   .masthead-inner { min-height: 4.25rem; }
-  .hero-layout, .bounty-layout, .testnet-layout { grid-template-columns: 1fr; }
+  .hero-layout, .direct-layout, .bounty-layout, .testnet-layout { grid-template-columns: 1fr; }
   .hero-copy { padding: 3.25rem 0 0; }
   h1 { max-width: 13ch; font-size: clamp(3rem, 11vw, 4.8rem); }
   .hero-art { width: 100%; height: clamp(10rem, 54vw, 17rem); margin: 0; object-fit: cover; object-position: center 62%; mask-image: linear-gradient(to bottom, transparent, black 15%, black 90%, transparent); }
-  .bounty-layout, .testnet-layout { gap: 2rem; }
+  .direct-layout, .bounty-layout, .testnet-layout { gap: 2rem; }
   .brand { gap: .4rem; }
   .hero-actions { margin-top: 1.3rem; }
 }

@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050e19">
-  <meta name="description" content="Explore Vanite, a proof-of-work testnet where miners can also find custom address patterns and earn bounties in test VNTE.">
+  <meta name="description" content="Mine Vanite blocks while searching for a vanity address for yourself, helping a friend with a split-key search, or working on a bounty in test VNTE.">
   <link rel="canonical" href="https://vanite.org/">
+  <link rel="icon" href="assets/vanite.png" type="image/png" sizes="64x64">
   <link rel="stylesheet" href="site.css">
   <script src="releases.js" defer></script>
   <title>Vanite — Proof of work and vanity addresses</title>
@@ -16,7 +17,7 @@
     <div class="wrap masthead-inner">
       <a class="brand" href="./" aria-label="Vanite home"><span class="brand-mark" aria-hidden="true"></span>Vanite</a>
       <nav aria-label="Main navigation">
-        <a href="#bounties">Bounties</a>
+        <a href="#search">Vanity search</a>
         <a href="#testnet">Testnet</a>
         <a href="https://github.com/Vanite-VNTE">GitHub</a>
       </nav>
@@ -28,20 +29,39 @@
         <div class="hero-copy">
           <p class="eyebrow hero-label">VNTE <span aria-hidden="true">/</span> Public testnet</p>
           <h1 id="hero-title">One search for blocks and <em>vanity addresses.</em></h1>
-          <p class="intro">Vanite miners can look for a buyer’s chosen address pattern while they mine the next block. The buyer keeps the spending key.</p>
+          <p class="intro">While mining Vanite blocks, you can look for a vanity address for yourself, help a friend find one, or fill a bounty for test VNTE.</p>
           <div class="hero-actions">
-            <a class="button primary" href="#bounties">Explore bounties</a>
+            <a class="button primary" href="#search">Explore vanity search</a>
             <a class="text-action" href="#testnet">Testnet software</a>
           </div>
         </div>
         <img class="hero-art" src="assets/work-field.webp" width="1280" height="1024" fetchpriority="high" alt="">
       </div>
     </section>
+    <section class="section direct-search" id="search" aria-labelledby="search-title">
+      <div class="wrap direct-layout">
+        <div>
+          <p class="eyebrow">Split-key search</p>
+          <h2 id="search-title">Find an address for yourself or a friend.</h2>
+          <p>These searches run outside the bounty system while your miner keeps looking for blocks.</p>
+        </div>
+        <div class="direct-options">
+          <div>
+            <h3>For yourself</h3>
+            <p>Pick the prefix you want. When your miner finds a match, your wallet combines the match receipt with your own secret to recover the spending key.</p>
+          </div>
+          <div>
+            <h3>For a friend</h3>
+            <p>Your friend shares a public search request and their chosen pattern. You mine with that request and send them the match receipt. They combine it with the secret they kept to recover their spending key.</p>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="bounties section" id="bounties" aria-labelledby="bounty-title">
       <div class="wrap bounty-layout">
         <div class="bounty-story">
           <p class="eyebrow">Address bounties</p>
-          <h2 id="bounty-title">Pick how an address begins or ends.</h2>
+          <h2 id="bounty-title">Offer a reward for a match.</h2>
           <p>A buyer picks a pattern and locks a reward in test VNTE. A miner who finds a match reserves it, then reveals the piece the buyer needs to complete the key.</p>
           <p>When the chain accepts that delivery before the deadline, it pays the miner. If the bounty expires unsettled, the buyer gets the reward back.</p>
         </div>
