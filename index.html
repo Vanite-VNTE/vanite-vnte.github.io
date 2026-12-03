@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050e19">
+  <meta name="description" content="Explore Vanite, a proof-of-work testnet where miners can also find custom address patterns and earn bounties in test VNTE.">
+  <link rel="canonical" href="https://vanite.org/">
+  <link rel="stylesheet" href="site.css">
+  <script src="releases.js" defer></script>
+  <title>Vanite — Proof of work and vanity addresses</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="./" aria-label="Vanite home"><span class="brand-mark" aria-hidden="true"></span>Vanite</a>
+      <nav aria-label="Main navigation">
+        <a href="#bounties">Bounties</a>
+        <a href="#testnet">Testnet</a>
+        <a href="https://github.com/Vanite-VNTE">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow hero-label">VNTE <span aria-hidden="true">/</span> Public testnet</p>
+          <h1 id="hero-title">One search for blocks and <em>vanity addresses.</em></h1>
+          <p class="intro">Vanite miners can look for a buyer’s chosen address pattern while they mine the next block. The buyer keeps the spending key.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#bounties">Explore bounties</a>
+            <a class="text-action" href="#testnet">Testnet software</a>
+          </div>
+        </div>
+        <img class="hero-art" src="assets/work-field.webp" width="1280" height="1024" fetchpriority="high" alt="">
+      </div>
+    </section>
+    <section class="bounties section" id="bounties" aria-labelledby="bounty-title">
+      <div class="wrap bounty-layout">
+        <div class="bounty-story">
+          <p class="eyebrow">Address bounties</p>
+          <h2 id="bounty-title">Pick how an address begins or ends.</h2>
+          <p>A buyer picks a pattern and locks a reward in test VNTE. A miner who finds a match reserves it, then reveals the piece the buyer needs to complete the key.</p>
+          <p>When the chain accepts that delivery before the deadline, it pays the miner. If the bounty expires unsettled, the buyer gets the reward back.</p>
+        </div>
+        <fieldset class="example">
+          <legend class="sr-only">Choose a prefix or suffix for the example address</legend>
+          <div class="example-title">
+            <h3>Example bounty</h3>
+            <span class="example-reward">5 test VNTE</span>
+          </div>
+          <p class="control-label" aria-hidden="true">Match position</p>
+          <input class="choice-input" type="radio" name="position" id="prefix">
+          <label class="choice" for="prefix">Prefix</label>
+          <input class="choice-input" type="radio" name="position" id="suffix" checked>
+          <label class="choice" for="suffix">Suffix</label>
+          <div class="example-result prefix-result">
+            <samp>0x<mark>cafe</mark>…29b8</samp>
+            <p>The first four hex digits spell <code>cafe</code>.</p>
+          </div>
+          <div class="example-result suffix-result">
+            <samp>0x29b8…<mark>cafe</mark></samp>
+            <p>The last four hex digits spell <code>cafe</code>.</p>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+    <section class="testnet section" id="testnet" aria-labelledby="testnet-title">
+      <div class="wrap testnet-layout">
+        <div>
+          <p class="eyebrow">Testnet software</p>
+          <h2 id="testnet-title">Run Vanite.</h2>
+          <p>The node verifies the chain. The tools include a miner, a wallet for test VNTE, and an explorer for blocks and bounties.</p>
+        </div>
+        <div class="release">
+          <h3>Version 0.2.0</h3>
+          <p id="release-status">Windows and Linux downloads, the whitepaper, and the protocol specification are planned for this release.</p>
+          <ul id="release-links" hidden aria-label="Public release files"></ul>
+          <a class="release-source" href="https://github.com/Vanite-VNTE">Vanite on GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand footer-brand" href="./" aria-label="Vanite home"><span class="brand-mark" aria-hidden="true"></span>Vanite</a>
+      <span>Vanite public testnet</span>
+    </div>
+  </footer>
+</body>
+</html>
