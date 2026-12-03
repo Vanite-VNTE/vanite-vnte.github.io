@@ -8,7 +8,6 @@
   <link rel="canonical" href="https://vanite.org/">
   <link rel="icon" href="assets/vanite.png" type="image/png" sizes="64x64">
   <link rel="stylesheet" href="site.css">
-  <script src="releases.js" defer></script>
   <title>Vanite — Proof of work and vanity addresses</title>
 </head>
 <body>
@@ -53,7 +52,7 @@
           <div>
             <h3>For a friend</h3>
             <p>Your friend shares a public search request and their chosen pattern. You mine with that request and send them the match receipt. They combine it with the secret they kept to recover their spending key.</p>
-            <a class="text-action" id="friend-guide" hidden>How to search for a friend</a>
+            <a class="text-action" href="https://github.com/Vanite-VNTE/vanite-tools/blob/v0.2.0/README.md#search-for-a-friend">How to search for a friend</a>
           </div>
         </div>
       </div>
@@ -94,12 +93,27 @@
           <p class="eyebrow">Testnet software</p>
           <h2 id="testnet-title">Run Vanite.</h2>
           <p>The node verifies the chain. The tools include a miner, a wallet for test VNTE, and an explorer for blocks and bounties.</p>
+          <ul class="project-docs" aria-label="Vanite documentation">
+            <li><a href="https://github.com/Vanite-VNTE/vanite-docs/blob/8578dff103b5fda7a31283897b78feeac370967f/TESTNET.md">Testnet setup guide</a></li>
+            <li><a href="https://raw.githubusercontent.com/Vanite-VNTE/vanite-docs/8578dff103b5fda7a31283897b78feeac370967f/Vanite-Whitepaper.pdf">Whitepaper (PDF)</a></li>
+            <li><a href="https://github.com/Vanite-VNTE/vanite-docs/blob/8578dff103b5fda7a31283897b78feeac370967f/PROTOCOL.md">Protocol specification</a></li>
+          </ul>
         </div>
         <div class="release">
-          <h3>Version 0.2.0</h3>
-          <p id="release-status">Windows and Linux downloads, the whitepaper, and the protocol specification are planned for this release.</p>
-          <ul id="release-links" hidden aria-label="Public release files"></ul>
-          <a class="release-source" href="https://github.com/Vanite-VNTE">Vanite on GitHub</a>
+          <h3>Testnet release v0.2.0</h3>
+          <p>Choose the x86-64 archive for your system. Verify its SHA-256 checksum before running it.</p>
+          <h4><a href="https://github.com/Vanite-VNTE/vanite-node/releases/tag/v0.2.0">Full node</a></h4>
+          <ul class="downloads" aria-label="Full node downloads">
+            <li><a aria-label="Download the full node for Windows" href="https://github.com/Vanite-VNTE/vanite-node/releases/download/v0.2.0/vanite-node-0.2.0-windows-x86_64.zip">Windows ZIP</a></li>
+            <li><a aria-label="Download the full node for Linux" href="https://github.com/Vanite-VNTE/vanite-node/releases/download/v0.2.0/vanite-node-0.2.0-linux-x86_64.tar.gz">Linux tar.gz</a></li>
+            <li><a aria-label="Full node SHA-256 checksums" href="https://github.com/Vanite-VNTE/vanite-node/releases/download/v0.2.0/SHA256SUMS">Checksums</a></li>
+          </ul>
+          <h4><a href="https://github.com/Vanite-VNTE/vanite-tools/releases/tag/v0.2.0">Miner, wallet and explorer</a></h4>
+          <ul class="downloads" aria-label="Miner, wallet and explorer downloads">
+            <li><a aria-label="Download the tools for Windows" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.2.0/vanite-tools-0.2.0-windows-x86_64.zip">Windows ZIP</a></li>
+            <li><a aria-label="Download the tools for Linux" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.2.0/vanite-tools-0.2.0-linux-x86_64.tar.gz">Linux tar.gz</a></li>
+            <li><a aria-label="Tools SHA-256 checksums" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.2.0/SHA256SUMS">Checksums</a></li>
+          </ul>
         </div>
       </div>
     </section>
