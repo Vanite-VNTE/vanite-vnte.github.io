@@ -79,6 +79,11 @@ h3 { margin: 0; font: 650 1.22rem/1.35 var(--sans); letter-spacing: -.025em; }
 .example-result p { margin: .8rem 0 0; color: var(--muted); }
 code { font: .95em var(--mono); }
 .testnet { background: #e9f0f2; border-top: 1px solid #d1dcdf; }
+.pool-card { margin-top: 1.3rem; padding: 1.15rem 1.25rem; border: 1px solid #b7c9cd; border-radius: .3rem; background: var(--paper); }
+.pool-card p { margin: .5rem 0 0; color: var(--muted); }
+.pool-endpoint strong { display: block; color: var(--ink); font-size: .875rem; }
+.pool-endpoint code { color: var(--blue); overflow-wrap: anywhere; }
+.pool-card .project-docs { margin-top: .35rem; }
 .release { border-left: 2px solid #7499aa; padding: .35rem 0 .35rem clamp(1.2rem, 2.5vw, 2.25rem); }
 .release p { margin: .6rem 0 .35rem; color: var(--muted); }
 .release h4 { margin: 1.25rem 0 0; font-size: 1rem; }
@@ -94,7 +99,8 @@ code { font: .95em var(--mono); }
   .direct-layout, .bounty-layout, .testnet-layout { gap: 2.4rem; }
 }
 @media (max-width: 42rem) {
-  .masthead-inner { min-height: 4.25rem; }
+  .masthead-inner { min-height: 4.25rem; flex-wrap: wrap; }
+  .masthead-inner nav { flex-wrap: wrap; }
   .hero-layout, .direct-layout, .bounty-layout, .testnet-layout { grid-template-columns: 1fr; }
   .hero-copy { padding: 3.25rem 0 0; }
   h1 { max-width: 13ch; font-size: clamp(3rem, 11vw, 4.8rem); }
