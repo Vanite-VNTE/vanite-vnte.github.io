@@ -95,7 +95,7 @@
         <div>
           <p class="eyebrow">Testnet software</p>
           <h2 id="testnet-title">Run public testnet v3.</h2>
-          <p>Start the full node with a fresh data directory, then open Desktop to mine, use your wallet or find a bounty. V3 starts with zero test VNTE. Mining funds the new ledger.</p>
+          <p>Desktop and the Reference Miner support solo mining, pool mining over TCP and encrypted pool mining over TLS. Run a full node for solo mining, wallet transactions and bounties. Pool miners connect directly to the pool.</p>
           <ul class="project-docs" aria-label="Vanite documentation">
             <li><a href="https://github.com/Vanite-VNTE/vanite-docs/blob/main/TESTNET.md">Testnet setup guide</a></li>
             <li><a href="https://raw.githubusercontent.com/Vanite-VNTE/vanite-docs/main/Vanite-Whitepaper.pdf">Whitepaper (PDF)</a></li>
@@ -103,8 +103,9 @@
           </ul>
           <section class="pool-card" id="mining-pool" aria-labelledby="pool-title">
             <h3 id="pool-title">Public testnet mining pool</h3>
-            <p>The pool shares block rewards among miners and charges a 0% fee. Connect with a <code>vanite/1</code> Stratum client using your public testnet payout address.</p>
+            <p>The pool shares block rewards among miners and charges a 0% fee. In Desktop, open <strong>Miner</strong>, choose <strong>Pool (TLS)</strong> and start mining. The Reference Miner uses <code>vanite-miner --mode tls</code>. Both use your wallet’s receiving address by default.</p>
             <p class="pool-endpoint"><strong>Stratum over TLS</strong> <code>stratum+tls://pool.vanite.org:3443</code></p>
+            <p class="pool-endpoint"><strong>Plain TCP</strong> <code>stratum+tcp://pool.vanite.org:3333</code></p>
             <ul class="project-docs" aria-label="Mining pool links">
               <li><a href="https://pool.vanite.org/">Open pool dashboard</a></li>
               <li><a href="https://github.com/Vanite-VNTE/vanite-docs/blob/main/POOL.md">Miner connection guide</a></li>
@@ -120,17 +121,17 @@
             <li><a aria-label="Download the full node for Linux" href="https://github.com/Vanite-VNTE/vanite-node/releases/download/v0.3.0/vanite-node-0.3.0-linux-x86_64.tar.gz">Linux tar.gz</a></li>
             <li><a aria-label="Full node SHA-256 checksums" href="https://github.com/Vanite-VNTE/vanite-node/releases/download/v0.3.0/SHA256SUMS">Checksums</a></li>
           </ul>
-          <h4><a href="https://github.com/Vanite-VNTE/vanite-tools/releases/tag/v0.4.0">Desktop wallet and miner 0.4.0</a></h4>
+          <h4><a href="https://github.com/Vanite-VNTE/vanite-tools/releases/tag/v0.5.0">Desktop wallet and miner 0.5.0</a></h4>
           <ul class="downloads" aria-label="Desktop downloads">
-            <li><a aria-label="Download Desktop for Windows" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.4.0/vanite-desktop-0.4.0-windows-x86_64.zip">Windows ZIP</a></li>
-            <li><a aria-label="Download Desktop for Linux" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.4.0/vanite-desktop-0.4.0-linux-x86_64.tar.gz">Linux tar.gz</a></li>
-            <li><a aria-label="Desktop SHA-256 checksums" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.4.0/SHA256SUMS">Checksums</a></li>
+            <li><a aria-label="Download Desktop for Windows" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.5.0/vanite-desktop-0.5.0-windows-x86_64.zip">Windows ZIP</a></li>
+            <li><a aria-label="Download Desktop for Linux" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.5.0/vanite-desktop-0.5.0-linux-x86_64.tar.gz">Linux tar.gz</a></li>
+            <li><a aria-label="Desktop SHA-256 checksums" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.5.0/SHA256SUMS">Checksums</a></li>
           </ul>
-          <h4><a href="https://github.com/Vanite-VNTE/vanite-tools/releases/tag/v0.4.0">Command-line tools 0.4.0</a></h4>
+          <h4><a href="https://github.com/Vanite-VNTE/vanite-tools/releases/tag/v0.5.0">Reference Miner and CLI tools 0.5.0</a></h4>
           <ul class="downloads" aria-label="Miner, wallet and explorer downloads">
-            <li><a aria-label="Download the tools for Windows" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.4.0/vanite-tools-0.4.0-windows-x86_64.zip">Windows ZIP</a></li>
-            <li><a aria-label="Download the tools for Linux" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.4.0/vanite-tools-0.4.0-linux-x86_64.tar.gz">Linux tar.gz</a></li>
-            <li><a aria-label="Tools SHA-256 checksums" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.4.0/SHA256SUMS">Checksums</a></li>
+            <li><a aria-label="Download the tools for Windows" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.5.0/vanite-tools-0.5.0-windows-x86_64.zip">Windows ZIP</a></li>
+            <li><a aria-label="Download the tools for Linux" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.5.0/vanite-tools-0.5.0-linux-x86_64.tar.gz">Linux tar.gz</a></li>
+            <li><a aria-label="Tools SHA-256 checksums" href="https://github.com/Vanite-VNTE/vanite-tools/releases/download/v0.5.0/SHA256SUMS">Checksums</a></li>
           </ul>
         </div>
       </div>
